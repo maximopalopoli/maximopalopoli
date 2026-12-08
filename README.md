@@ -1,6 +1,6 @@
 # Hi there 👋
 
-Backend engineer from Buenos Aires. Computer Engineering graduate from the University of Buenos Aires (2026). I work mostly in Rust, Go and Elixir.
+Backend engineer from Buenos Aires. Computer Engineering graduate from the University of Buenos Aires (2026). I work mostly in Rust, Go and Python.
 
 Most of my work lives in other organizations' repositories, so it doesn't show up on this profile. Around 350 pull requests across these four:
 
